@@ -1,0 +1,8 @@
+streamlit>=1.42.0
+requests>=2.31.0
+python-dotenv>=1.0.0   # 선택: 없어도 내장 .env 파서가 동작
+pillow>=10.0.0   # 사진 보정(리사이즈·대비·선명화)
+# 선택: 로컬 OCR. 시스템에 tesseract 실행 파일과 한국어 언어팩(kor)도 설치해야 동작합니다.
+# pytesseract>=0.3.10
+folium>=0.17.0           # 약국 지도(선택: 없으면 st.map으로 대체)
+streamlit-folium>=0.22.0

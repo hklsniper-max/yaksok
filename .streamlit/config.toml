@@ -1,0 +1,10 @@
+[theme]
+# v5.1 가독성 개편: 소프트 틸 포인트 · 오프화이트 배경 · 짙은 슬레이트 본문
+primaryColor = "#1B8A7A"
+backgroundColor = "#F8FAFC"
+secondaryBackgroundColor = "#F1F5F9"
+textColor = "#1E293B"
+font = "sans serif"
+
+[client]
+toolbarMode = "minimal"
